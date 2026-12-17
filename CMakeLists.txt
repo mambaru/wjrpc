@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.10)
 
-project(wjrpc VERSION "0.9.8")
+project(wjrpc VERSION "0.9.9")
 
 include(cmake/ci.cmake)
 
